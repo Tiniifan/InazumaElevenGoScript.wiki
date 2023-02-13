@@ -12,7 +12,6 @@ if (CMND_GET_GAME_VERSION() == GAME_VER_SH) {
   //Do only for Shadow Version
 }
 ```
-
 ### CMND_GET_ELASPED_FRAME
 Return the number of frames elapsed
 ```squirrel
@@ -25,13 +24,10 @@ WaitFrame <- function ( number )
   }
 };
 ```
-
 ### CMND_SET_SYS_IFLAG
 Unknown
-
 ### CMND_GET_SYS_IFLAG
 Unknown
-
 ### CMND_KEY_INPUT
 Function with 2 argument:
 - The button pressed can be "A", "B", "X", "Y" "L", "R", "Start", "Select", "Touch"
@@ -45,7 +41,6 @@ if (CMND_KEY_INPUT("A", "Down")) {
   // Do only if user press B button
 }
 ```
-
 ### CMND_RANDOM
 Return a random value between 0 and the argument passed
 ```squirrel
@@ -57,7 +52,6 @@ if (random == 0) {
   // Not Lucky
 }
 ```
-
 ### CMND_GET_LANGUAGE_CODE
 Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
 ```squirrel
@@ -66,4 +60,34 @@ local language = CMND_GET_LANGUAGE_CODE()
 if (language != "fr") {
   // you are not french
 }
+```
+### CMND_GET_LANGUAGE_CODE
+Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
+```squirrel
+local language = CMND_GET_LANGUAGE_CODE()
+if (language != "fr") {
+  // you are not french
+}
+```
+### CMND_GET_HASH
+Return the CRC32 of the player
+```squirrel
+local crc32 = CMND_GET_HASH("para_cp0008")
+```
+### CMND_IS_EQUIPMENT_MANIP
+Unknown
+### CMND_CREATE_MANIP_CHARA
+Unknown
+### CMND_CREATE_MANIP_CHARA
+
+Function with 3 argument:
+Creates a character that follows the main player
+- Character Statut
+  - 0 -> Player
+  - 1 -> NPC
+- Character Model
+- Character Uniform
+```squirrel
+local apnus = CMND_CREATE_GUEST_CHARA(0, 1067, 16);
+local alexZabel = CMND_CREATE_GUEST_CHARA(1, 17);
 ```
