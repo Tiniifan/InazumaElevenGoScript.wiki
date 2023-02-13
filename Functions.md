@@ -69,16 +69,16 @@ if (language != "fr") {
   // you are not french
 }
 ```
-### CMND_GET_HASH
+## CMND_GET_HASH
 Return the CRC32 of the player
 ```squirrel
 local crc32 = CMND_GET_HASH("para_cp0008")
 ```
-### CMND_IS_EQUIPMENT_MANIP
+## CMND_IS_EQUIPMENT_MANIP
 Unknown
-### CMND_CREATE_MANIP_CHARA
+## CMND_CREATE_MANIP_CHARA
 Unknown
-### CMND_CREATE_MANIP_CHARA
+## CMND_CREATE_MANIP_CHARA
 
 Function with 3 argument:
 Creates a character that follows the main player
