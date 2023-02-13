@@ -61,25 +61,18 @@ if (language != "fr") {
   // you are not french
 }
 ```
-## CMND_GET_LANGUAGE_CODE
-Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
-```squirrel
-local language = CMND_GET_LANGUAGE_CODE()
-if (language != "fr") {
-  // you are not french
-}
-```
 ## CMND_GET_HASH
 Return the CRC32 of the player
 ```squirrel
 local crc32 = CMND_GET_HASH("para_cp0008")
 ```
+## CMND_GET_HASH
+Unknown
 ## CMND_IS_EQUIPMENT_MANIP
 Unknown
 ## CMND_CREATE_MANIP_CHARA
 Unknown
-## CMND_CREATE_MANIP_CHARA
-
+## CMND_CREATE_GUEST_CHARA
 Function with 3 argument:
 Creates a character that follows the main player
 - Character Statut
