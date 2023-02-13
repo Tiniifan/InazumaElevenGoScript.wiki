@@ -12,7 +12,7 @@ if (CMND_GET_GAME_VERSION() == GAME_VER_SH) {
   //Do only for Shadow Version
 }
 ```
-### CMND_GET_ELASPED_FRAME
+## CMND_GET_ELASPED_FRAME
 Return the number of frames elapsed
 ```squirrel
 WaitFrame <- function ( number )
@@ -24,11 +24,11 @@ WaitFrame <- function ( number )
   }
 };
 ```
-### CMND_SET_SYS_IFLAG
+## CMND_SET_SYS_IFLAG
 Unknown
-### CMND_GET_SYS_IFLAG
+## CMND_GET_SYS_IFLAG
 Unknown
-### CMND_KEY_INPUT
+## CMND_KEY_INPUT
 Function with 2 argument:
 - The button pressed can be "A", "B", "X", "Y" "L", "R", "Start", "Select", "Touch"
 - The value of the button
@@ -41,7 +41,7 @@ if (CMND_KEY_INPUT("A", "Down")) {
   // Do only if user press B button
 }
 ```
-### CMND_RANDOM
+## CMND_RANDOM
 Return a random value between 0 and the argument passed
 ```squirrel
 // Generate a random number from 0 to 9
@@ -52,7 +52,7 @@ if (random == 0) {
   // Not Lucky
 }
 ```
-### CMND_GET_LANGUAGE_CODE
+## CMND_GET_LANGUAGE_CODE
 Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
 ```squirrel
 // Generate a random number from 0 to 9
@@ -61,7 +61,7 @@ if (language != "fr") {
   // you are not french
 }
 ```
-### CMND_GET_LANGUAGE_CODE
+## CMND_GET_LANGUAGE_CODE
 Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
 ```squirrel
 local language = CMND_GET_LANGUAGE_CODE()
