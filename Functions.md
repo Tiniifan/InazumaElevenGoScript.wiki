@@ -73,8 +73,8 @@ Unknown
 ## CMND_CREATE_MANIP_CHARA
 Unknown
 ## CMND_CREATE_GUEST_CHARA
-Function with 3 argument:
 Creates a character that follows the main player
+Function with 3 argument:
 - Character Statut
   - 0 -> Player
   - 1 -> NPC
@@ -83,4 +83,17 @@ Creates a character that follows the main player
 ```squirrel
 local apnus = CMND_CREATE_GUEST_CHARA(0, 1067, 16);
 local alexZabel = CMND_CREATE_GUEST_CHARA(1, 17);
+```
+## CMND_CREATE_CHARA
+Creates a character for some animation
+Function with 6 arguments:
+- Unknown
+- Memory
+- Model Path
+- Unknown
+- Unknown
+- Unknown
+```squirrel
+local hTenmaH = CMND_CREATE_CHARA(3, "\x0082\x00c4\x0082\x00f1\x0082\x00dcH", "data/chr/model/waza/ev_chr/ev_cp0008a.xc", "dmy", 2, false);
+CMND_LOAD_MOTION(hTenmaH, "data/chr/motion/waza/hqev010100/hqev010100_cp0008a.xc");
 ```
