@@ -12,3 +12,16 @@ if (CMND_GET_GAME_VERSION() == GAME_VER_SH) {
   //Do only for Shadow Version
 }
 ```
+
+### CMND_GET_ELASPED_FRAME
+Get the number of frames elapsed
+```squirrel
+WaitFrame <- function ( number )
+{
+  while (number > 0) 
+  {
+    suspend();
+    number -= CMND_GET_ELASPED_FRAME();
+  }
+};
+```
