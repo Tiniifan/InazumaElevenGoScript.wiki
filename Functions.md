@@ -25,3 +25,22 @@ WaitFrame <- function ( number )
   }
 };
 ```
+### CMND_SET_SYS_IFLAG
+Unknown
+
+### CMND_GET_SYS_IFLAG
+Unknown
+
+### CMND_KEY_INPUT
+Function with 2 argument:
+- The button pressed can be "A", "B", "X", "Y" "L", "R", "Start", "Select", "Touch"
+- The value of the button
+  - "Down" if the button is pressed
+  - "Up" if the button is not pressed
+```squirrel
+if (CMND_KEY_INPUT("A", "Down")) { 
+  // Do only if user press A button
+} else if (CMND_KEY_INPUT("B", "Down")) {
+  // Do only if user press B button
+}
+```
