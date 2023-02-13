@@ -44,3 +44,15 @@ if (CMND_KEY_INPUT("A", "Down")) {
   // Do only if user press B button
 }
 ```
+
+## CMND_RANDOM
+Generate a random value
+```squirrel
+// Generate a random number from 0 to 9
+local random = CMND_RANDOM(10)
+if (random == 0) {
+  // Lucky
+} else {
+  // Not Lucky
+}
+```
