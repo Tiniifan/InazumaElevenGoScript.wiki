@@ -14,7 +14,7 @@ if (CMND_GET_GAME_VERSION() == GAME_VER_SH) {
 ```
 
 ### CMND_GET_ELASPED_FRAME
-Get the number of frames elapsed
+Return the number of frames elapsed
 ```squirrel
 WaitFrame <- function ( number )
 {
@@ -25,6 +25,7 @@ WaitFrame <- function ( number )
   }
 };
 ```
+
 ### CMND_SET_SYS_IFLAG
 Unknown
 
@@ -45,8 +46,8 @@ if (CMND_KEY_INPUT("A", "Down")) {
 }
 ```
 
-## CMND_RANDOM
-Generate a random value
+### CMND_RANDOM
+Return a random value between 0 and the argument passed
 ```squirrel
 // Generate a random number from 0 to 9
 local random = CMND_RANDOM(10)
@@ -54,5 +55,15 @@ if (random == 0) {
   // Lucky
 } else {
   // Not Lucky
+}
+```
+
+### CMND_GET_LANGUAGE_CODE
+Return the language value of the game, value can be: "de", "en", "es", "fr", "it", "jp" (only on japanese version)
+```squirrel
+// Generate a random number from 0 to 9
+local language = CMND_GET_LANGUAGE_CODE()
+if (language != "fr") {
+  // you are not french
 }
 ```
