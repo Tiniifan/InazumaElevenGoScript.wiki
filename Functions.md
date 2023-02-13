@@ -97,3 +97,6 @@ Function with 6 arguments:
 local hTenmaH = CMND_CREATE_CHARA(3, "\x0082\x00c4\x0082\x00f1\x0082\x00dcH", "data/chr/model/waza/ev_chr/ev_cp0008a.xc", "dmy", 2, false);
 CMND_LOAD_MOTION(hTenmaH, "data/chr/motion/waza/hqev010100/hqev010100_cp0008a.xc");
 ```
+## CMND_SYNC_EVENT_CHARA
+Unknown
+## CMND_LOAD_MOTION
