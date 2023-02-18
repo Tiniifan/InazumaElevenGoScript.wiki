@@ -116,12 +116,12 @@ WaitLoading(Axel);
 ## SetCharaPosAndMotName
 Postions the player\
 Function with 6 arguments:
--Player variable
--X axis
--Z axis
--Y axis
--Player direction in degrees
--Memory
+- Player variable
+- X axis
+- Z axis
+- Y axis
+- Player direction in degrees
+- Memory
 ```squirrel
 SetCharaPosAndMotName(Axel, [
 		-6.0,
