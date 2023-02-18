@@ -100,15 +100,6 @@ CMND_LOAD_MOTION(hTenmaH, "data/chr/motion/waza/hqev010100/hqev010100_cp0008a.xc
 Unknown
 ## CMND_LOAD_MOTION
 Unknown
-## CreateEvLowMdlForNumber
-Creates a npc, this function needs to be stored in a variable to call it later on\
-Function with 3 arguments:
-- Memory
-- Player
-- Uniform
-```squirrel
-local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 0008, 1);
-```
 ## CMND_SET_ENABLE
 Enables a function that has been created\
 Function with 2 arguments:
