@@ -3,6 +3,15 @@
 These functions come from the file ie4_ev_main.nut, they are functions to be able to implement more easily useful stuff for the events. 
 They call functions of the library. Even if these functions are only for events they can be used in another script like the match scripts without importing the script.
 
+## CreateEvLowMdlForNumber
+Creates a npc, this function needs to be stored in a variable to call it later on\
+Function with 3 arguments:
+- Memory
+- Player
+- Uniform
+```squirrel
+local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 0008, 1);
+```
 ## WaitLoading
 Loads the npc from the CreateEvLowMdlForNumber function
 ```squirrel
