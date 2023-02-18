@@ -66,8 +66,6 @@ Return the CRC32 of the player
 ```squirrel
 local crc32 = CMND_GET_HASH("para_cp0008")
 ```
-## CMND_GET_HASH
-Unknown
 ## CMND_IS_EQUIPMENT_MANIP
 Unknown
 ## CMND_CREATE_MANIP_CHARA
