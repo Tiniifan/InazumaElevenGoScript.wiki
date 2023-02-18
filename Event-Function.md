@@ -13,7 +13,7 @@ Function with 3 arguments:
 local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 8, 1);
 ```
 ## WaitLoading
-Wait for the game to load the object (the objectcan be a character or an image)
+Wait for the game to load the object (the object can be a character or an image)
 ```squirrel
 // Character
 local Axel = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
