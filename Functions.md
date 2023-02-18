@@ -177,7 +177,7 @@ Function with 2 arguments:
 CMND_SET_MOTION(Arion, "\x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b01");
 ```
 ## CMND_SET_ICON_TO_CHARA
-Shows a icon above the player's head\
+Shows an icon above the player's head\
 There are a couple different icons based on the memory\
 Functions with 2 arguments:
 - Player variable
