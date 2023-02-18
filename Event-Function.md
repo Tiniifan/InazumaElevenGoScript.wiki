@@ -1,21 +1,26 @@
 **What it is**
 
-These functions come from the file ie4_ev_main.nut, they are functions to be able to implement more easily useful stuff for the events. 
+These functions come from the file ie4_ev_main.nut, they are functions to be able to implement more easily useful stuff for the events.  
 They call functions of the library. Even if these functions are only for events they can be used in another script like the match scripts without importing the script.
 
 ## CreateEvLowMdlForNumber
 Creates a npc, this function needs to be stored in a variable to call it later on\
 Function with 3 arguments:
 - Memory
-- Player
+- Player Number
 - Uniform
 ```squirrel
-local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 0008, 1);
+local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 8, 1);
 ```
 ## WaitLoading
-Loads the npc from the CreateEvLowMdlForNumber function
+Wait for the game to load the object (the objectcan be a character or an image)
 ```squirrel
+// Character
+local Axel = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
 WaitLoading(Axel);
+// Image
+local hImg = CMND_LOAD_IMAGE("\x008cx\x008d\x0090\x0094w\x008ci", "data/img/ctn01.xi");
+WaitLoading(hImg);
 ```
 ## SetCharaPosAndMotName
 Positions the player\
@@ -76,13 +81,17 @@ ChapterTitleCall("01");
 ```
 ## AddParty
 Adds a player to your party\
-Function with 4 arguments:
+Function with 5 arguments:
 - Player number
-- Unknown
-- Unknown
-- Unknown
+- PtLock (Unknown, maybe technique lock?)
+- Avatar Enable
+- Avatar Lock
+- Level (if you don't put the fifth argument the level of the player is 1)
 ```squirrel
+// With 4 arguments
 AddParty("para_cp0008", true, true, true);
+// With 5 arguments
+AddParty("para_cp0008", true, true, true, 99);
 ```
 ## ResetEvLowMdlForCharaPlayer
 Assigns an uniform to the added player, this function needs to be stored in a variable to call it later on
@@ -95,6 +104,7 @@ Shows text from the story
 CreateSpeech("ev100");
 ```
 ## ReserveMapJump
+Reserve functions store the action in memory and execute the action when the event is ended
 Warps player to certain map and position\
 Function with 5 arguments:
 - Map name
@@ -114,7 +124,7 @@ ReserveMapJump("mr02b02", [
 Give item to player\
 Function with 2 arguments:
 - Item number
-- Unknown
+- Quantity
 ```squirrel
 RunGetItem("ssa0100", 1);
 ```
