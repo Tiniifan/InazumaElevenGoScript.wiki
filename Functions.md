@@ -106,7 +106,7 @@ Function with 3 arguments:
 - Player
 - Uniform
 ```squirrel
-local Axel = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
+local Arion = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 0008, 1);
 ```
 ## WaitLoading
 Loads the npc from the CreateEvLowMdlForNumber function
@@ -114,12 +114,12 @@ Loads the npc from the CreateEvLowMdlForNumber function
 WaitLoading(Axel);
 ```
 ## CMND_SET_ENABLE
-Enables the npc that has been created\
+Enables a function that has been created\
 Function with 2 arguments:
-- Player variable
+- Variable
 - Unknown
 ```squirrel
-CMND_SET_ENABLE(Axel, true);
+CMND_SET_ENABLE(Arion, true);
 ```
 ## SetCharaPosAndMotName
 Positions the player\
@@ -131,7 +131,7 @@ Function with 6 arguments:
 - Player direction in degrees
 - Memory
 ```squirrel
-SetCharaPosAndMotName(Axel, [
+SetCharaPosAndMotName(Arion, [
 		-6.0,
 		0.30000001,
 		-43.299999,
@@ -149,7 +149,7 @@ Function with 7 arguments:
 - Unknown
 - Unknown
 ```squirrel
-CMND_CHR_POS_VAL_TRG(Axel, [
+CMND_CHR_POS_VAL_TRG(Arion, [
 		-40.0,
 		0.30000001,
 		-40.0
@@ -159,9 +159,123 @@ CMND_CHR_POS_VAL_TRG(Axel, [
 Turns the character around\
 Function with 4 arguments:
 - Player variable
-- Unknown
-- Player direction in degrees
+- Turn to player
+ - 0 -> Standard
+ - Player variable -> Turns to player
+- Player direction in degrees (keep it as 0 if the 2nd argument is a player variable)
 - Unknown
 ```squirrel
-CMND_CHR_TURN_AUTO_TRG(Axel, 0, -90, 1);
+CMND_CHR_TURN_AUTO_TRG(Arion, 0, -90, 1);
+```
+## CMND_SET_MOTION
+Allows a character to a gesture\
+There are a couple different gestures based on the memory\
+Function with 2 arguments:
+- Player variable
+- Memory
+```squirrel
+CMND_SET_MOTION(Arion, "\x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b01");
+```
+## CMND_SET_ICON_TO_CHARA
+Shows a icon above the player's head\
+There are a couple different icons based on the memory\
+Functions with 2 arguments:
+- Player variable
+- Memory
+ - \x0083r\x0083b\x0083N\x0083\x008a01 -> Exclamation mark
+ - \x0083n\x0083b\x0082\x00c6\x0082\x00b7\x0082\x00e901 -> Cheer
+ - \x0097\x00a7\x0082\x00bf07 -> Wave
+```squirrel
+CMND_SET_ICON_TO_CHARA(Arion, "\x0083r\x0083b\x0083N\x0083\x008a01");
+```
+## WaitFrame
+Waits a certain number of seconds before continuing
+```squirrel
+WaitFrame(65);
+```
+## ShowTutorial2
+Shows a tutorial image\
+Function with 2 arguments:
+- Image name
+- Unknown
+```squirrel
+ShowTutorial2("tt1071", 1);
+```
+## SetGameSubPhase
+Actives the story objective bar\
+Function with 2 arguments:
+- Phase number
+- Status
+ - true -> actived
+ - false -> finished
+```squirrel
+SetGameSubPhase(10010010, true);
+```
+## PlayMovie
+Plays a cutscene\
+Functions with 5 arguments:
+- Scene name
+- Audio
+- Unknown
+- Unknown
+- Unknown
+- Unknown
+```squirrel
+PlayMovie("scene06", "a4m04a", false, false, false, EV_MOVIE_FADE_IN);
+```
+## CMND_LOAD_IMAGE
+Loads an image, this function needs to be stored in a variable to call it later on\
+Function with 2 arguments:
+- Memory
+- Image location
+```squirrel
+local hImg = CMND_LOAD_IMAGE("\x008cx\x008d\x0090\x0094w\x008ci", "data/img/ctn01.xi");
+```
+## CMND_DELETE_IMAGE
+Deletes created image\
+Function with 1 argument:
+- Image name
+```squirrel
+CMND_DELETE_IMAGE(hImg);
+```
+## ChapterTitleCall
+Shows the assigned chapter image
+```squirrel
+ChapterTitleCall("01");
+```
+## AddParty
+Adds a player to your party\
+Function with 4 arguments:
+- Player number
+- Unknown
+- Unknown
+- Unknown
+```squirrel
+AddParty("para_cp0008", true, true, true);
+```
+## ResetEvLowMdlForCharaPlayer
+Assigns an uniform to the added player, this function needs to be stored in a variable to call it later on\
+```squirrel
+local Arion = ResetEvLowMdlForCharaPlayer(1);
+```
+## CreateSpeech
+Shows text from the story
+```squirrel
+CreateSpeech("ev100");
+```
+## ReserveMapJump
+Warps player to certain map and position\
+Function with 5 arguments:
+- Map name
+- X axis
+- Z axis
+- Y axis
+- Player direction in degrees
+```squirrel
+ReserveMapJump("mr02b02", [
+		115.7,
+		30.299999,
+		-233.7,
+		0
+	]);
 ```
