@@ -173,12 +173,12 @@ There are a couple different gestures based on the memory\
 Function with 3 arguments:
 - Player variable
 - Memory
- - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b01 -> Nod
- - \x0097\x00a7\x0082\x00bf07 -> Wave
- - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b03 -> Hands together
- - \x0097\x00a7\x0082\x00bf01\x0089\x00ef\x0098b03 -> Fired up
- - \x0097\x00a7\x0082\x00bf01\x0089\x00ef\x0098b02 -> Hand forward
- - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b02 -> Give
+  - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b01 -> Nod
+  - \x0097\x00a7\x0082\x00bf07 -> Wave
+  - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b03 -> Hands together
+  - \x0097\x00a7\x0082\x00bf01\x0089\x00ef\x0098b03 -> Fired up
+  - \x0097\x00a7\x0082\x00bf01\x0089\x00ef\x0098b02 -> Hand forward
+  - \x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b02 -> Give
 -Unknown
 ```squirrel
 CMND_SET_MOTION(Arion, "\x0097\x00a7\x0082\x00bf07\x0089\x00ef\x0098b01", 2);
@@ -189,8 +189,8 @@ There are a couple different icons based on the memory\
 Functions with 2 arguments:
 - Player variable
 - Memory
- - \x0083r\x0083b\x0083N\x0083\x008a01 -> Exclamation mark
- - \x0083n\x0083b\x0082\x00c6\x0082\x00b7\x0082\x00e901 -> Cheer
+  - \x0083r\x0083b\x0083N\x0083\x008a01 -> Exclamation mark
+  - \x0083n\x0083b\x0082\x00c6\x0082\x00b7\x0082\x00e901 -> Cheer
 ```squirrel
 CMND_SET_ICON_TO_CHARA(Arion, "\x0083r\x0083b\x0083N\x0083\x008a01");
 ```
@@ -212,8 +212,8 @@ Actives the story objective bar\
 Function with 2 arguments:
 - Phase number
 - Status
- - true -> actived
- - false -> finished
+  - true -> actived
+  - false -> finished
 ```squirrel
 SetGameSubPhase(10010010, true);
 ```
