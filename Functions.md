@@ -98,7 +98,7 @@ CMND_LOAD_MOTION(hTenmaH, "data/chr/motion/waza/hqev010100/hqev010100_cp0008a.xc
 ## CMND_SYNC_EVENT_CHARA
 Unknown
 ## CMND_LOAD_MOTION
-
+Unknown
 ## CreateEvLowMdlForNumber
 Creates a npc, this function needs to be stored in a variable to call it later on\
 Function with 3 arguments:
@@ -113,8 +113,16 @@ Loads the npc from the CreateEvLowMdlForNumber function
 ```squirrel
 WaitLoading(Axel);
 ```
+## CMND_SET_ENABLE
+Enables the npc that has been created\
+Function with 2 arguments:
+- Player variable
+- Unknown
+```squirrel
+CMND_SET_ENABLE(Axel, true);
+```
 ## SetCharaPosAndMotName
-Postions the player\
+Positions the player\
 Function with 6 arguments:
 - Player variable
 - X axis
@@ -129,4 +137,31 @@ SetCharaPosAndMotName(Axel, [
 		-43.299999,
 		180
 	], "\x0097\x00a7\x0082\x00bf01");
+```
+## CMND_CHR_POS_VAL_TRG
+Move a character\
+Function with 7 arguments:
+- Player variable
+- X axis
+- Z axis
+- Y axis
+- Unknown
+- Unknown
+- Unknown
+```squirrel
+CMND_CHR_POS_VAL_TRG(Axel, [
+		-40.0,
+		0.30000001,
+		-40.0
+	], 999, 0, EV_MINI_CHARA_MOVE_SPEED_WALK);
+```
+## CMND_CHR_TURN_AUTO_TRG
+Turns the character around\
+Function with 4 arguments:
+- Player variable
+- Unknown
+- Player direction in degrees
+- Unknown
+```squirrel
+CMND_CHR_TURN_AUTO_TRG(Axel, 0, -90, 1);
 ```
