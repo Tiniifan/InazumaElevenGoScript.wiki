@@ -128,3 +128,8 @@ Function with 2 arguments:
 ```squirrel
 RunGetItem("ssa0100", 1);
 ```
+## EncountEffect
+Shows encounter lightning bolt effect
+```squirrel
+EncountEffect();
+```
