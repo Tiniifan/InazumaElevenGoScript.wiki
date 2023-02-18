@@ -254,7 +254,7 @@ Function with 4 arguments:
 AddParty("para_cp0008", true, true, true);
 ```
 ## ResetEvLowMdlForCharaPlayer
-Assigns an uniform to the added player, this function needs to be stored in a variable to call it later on\
+Assigns an uniform to the added player, this function needs to be stored in a variable to call it later on
 ```squirrel
 local Arion = ResetEvLowMdlForCharaPlayer(1);
 ```
