@@ -100,7 +100,7 @@ Unknown
 ## CMND_LOAD_MOTION
 
 ## CreateEvLowMdlForNumber
-Creates a npc, this function needs to be stored in a variabel to call it later on\
+Creates a npc, this function needs to be stored in a variable to call it later on\
 Function with 3 arguments:
 - Memory
 - Player
