@@ -179,3 +179,22 @@ Function with 1 argument:
 ```squirrel
 CMND_DELETE_IMAGE(hImg);
 ```
+## CMND_TEAM_GP_RECV_ALL
+Recovers all GP/FP from your team
+```squirrel
+CMND_TEAM_GP_RECV_ALL();
+```
+## CMND_TEAM_TP_RECV_ALL
+Recovers all TP from your team
+```squirrel
+CMND_TEAM_TP_RECV_ALL();
+```
+## CMND_SOCCER_BATTLE
+Start a football battle\
+Function with 3 arguments:
+- Battle map
+- Battle script
+- Unknown
+```squirrel
+CMND_SOCCER_BATTLE("mf15b03", "btl0304", true);
+```
