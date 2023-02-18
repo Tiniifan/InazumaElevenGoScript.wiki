@@ -101,7 +101,7 @@ Unknown
 
 ## CreateEvLowMdlForNumber
 Creates a npc
-Function with 3 arguments
+Function with 3 arguments:
 - Memory
 - Player
 - Uniform
