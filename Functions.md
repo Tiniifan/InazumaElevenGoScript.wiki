@@ -113,3 +113,20 @@ Loads the npc from the CreateEvLowMdlForNumber function
 ```squirrel
 WaitLoading(Axel);
 ```
+## SetCharaPosAndMotName
+Postions the player\
+Function with 6 arguments:
+-Player variable
+-X axis
+-Z axis
+-Y axis
+-Player direction in degrees
+-Memory
+```squirrel
+SetCharaPosAndMotName(Axel, [
+		-6.0,
+		0.30000001,
+		-43.299999,
+		180
+	], "\x0097\x00a7\x0082\x00bf01");
+```
