@@ -106,10 +106,10 @@ Function with 3 arguments:
 - Player
 - Uniform
 ```squirrel
-local variablename = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
+local Axel = CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
 ```
 ## WaitLoading
-Loads the npc from the CreateEvLowMdlForNumber function\
+Loads the npc from the CreateEvLowMdlForNumber function
 ```squirrel
-WaitLoading(variablename);
+WaitLoading(Axel);
 ```
