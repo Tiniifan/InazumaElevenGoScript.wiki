@@ -98,3 +98,13 @@ CMND_LOAD_MOTION(hTenmaH, "data/chr/motion/waza/hqev010100/hqev010100_cp0008a.xc
 ## CMND_SYNC_EVENT_CHARA
 Unknown
 ## CMND_LOAD_MOTION
+
+## CreateEvLowMdlForNumber
+Creates a npc
+Function with 3 arguments
+- Memory
+- Player
+- Uniform
+```squirrel
+CreateEvLowMdlForNumber("\x0083g\x0083L\x0083kwD", 1710, 1);
+```
