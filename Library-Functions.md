@@ -198,3 +198,52 @@ Function with 3 arguments:
 ```squirrel
 CMND_SOCCER_BATTLE("mf15b03", "btl0304", true);
 ```
+## CMND_BTL_ADD_MEMBER
+Adds a player to your battle party\
+Function with 4 arguments:
+- Unknown
+- Player number
+- Unknown
+- Unknown
+```squirrel
+CMND_BTL_ADD_MEMBER(0, "para_cp0308", 1, 2);
+```
+## CMND_BTL_CHANGR_MEMBER_POS
+Changes the position of a player in your battle team\
+Function with 3 arguments:
+- Unknown
+- Player number
+- Position
+  - 1 to 5
+```squirrel
+CMND_BTL_CHANGR_MEMBER_POS(0, "para_cp0032", 1);
+```
+## CMND_BTL_SET_TEAM_NAME
+Set your team name for battles\
+Function with 3 arguments:
+- Unknown
+- Unknown
+- Team name
+```squirrel
+CMND_BTL_SET_TEAM_NAME(0, 1, "name_te0997");
+```
+## CMND_BTL_CHANGE_UNIFORM
+Changes your player uniform for battles\
+Function with 4 arguments:
+- Unknown
+- Player number
+- Uniform
+- Home/Away
+  - 0 -> Home
+  - 1 -> Away
+```squirrel
+CMND_BTL_CHANGE_UNIFORM(0, "para_cp0005", 1, 1);
+```
+## CMND_BTL_SET_TIMER
+Set the time for battles\
+Function with 2 arguments:
+- Type
+- Seconds
+```squirrel
+CMND_BTL_SET_TIMER("timer", 300);
+```
