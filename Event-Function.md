@@ -133,3 +133,42 @@ Shows encounter lightning bolt effect
 ```squirrel
 EncountEffect();
 ```
+## SetHiMdlPosAndMotID
+Shows model when talking\
+Function with 6 arguments:
+- Player variable
+- Position
+  - EV_CHARA_POS_RIGHT -> Right
+  - EV_CHARA_POS_LEFT -> Left
+- Pose
+  - 11 -> Normal
+  - 41 -> One hand on your side
+  - 61 -> Crossed arms
+- Expression (based on texture)
+- Unknown 
+```squirrel
+SetHiMdlPosAndMotID(Arion, EV_CHARA_POS_RIGHT, [
+		61,
+		2,
+		3
+	], "cp0008");
+```
+## StandEventCharaFadeWait
+Fades the character model in or out\
+Function with 2 arguments:
+- Player variable
+- Opacity
+  - 0.0 -> Fade out
+  - 1.0 -> Fade in
+```squirrel
+StandEventCharaFadeWait(Arion, 1.0);
+```
+## CreateEvHiMdlForNumber
+Create model for talking, this function needs to be stored in a variable to call it later on\
+Function with 3 arguments:
+- Memory
+- Player number
+- Uniform
+```squirrel
+local Arion = CreateEvHiMdlForNumber("\x0082\x00c4\x0082\x00f1\x0082\x00dcH", 8, 1);
+```
