@@ -146,6 +146,7 @@ Function with 6 arguments:
   - 61 -> Crossed arms
 - Expression (based on texture)
 - Unknown 
+- Player number
 ```squirrel
 SetHiMdlPosAndMotID(Arion, EV_CHARA_POS_RIGHT, [
 		61,
