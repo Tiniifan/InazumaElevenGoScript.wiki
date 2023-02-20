@@ -142,8 +142,11 @@ Function with 6 arguments:
   - EV_CHARA_POS_LEFT -> Left
 - Pose
   - 11 -> Normal
-  - 41 -> One hand on your side
+  - 41 -> Hand on side
+  - 52 -> Hand on side with arm up movement
   - 61 -> Crossed arms
+  - 71 -> Angry
+  - 91 -> Hand in pocket
 - Expression (based on texture)
 - Unknown 
 - Player number
