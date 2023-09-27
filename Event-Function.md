@@ -23,14 +23,15 @@ local hImg = CMND_LOAD_IMAGE("\x008cx\x008d\x0090\x0094w\x008ci", "data/img/ctn0
 WaitLoading(hImg);
 ```
 ## SetCharaPosAndMotName
-Positions the player\
-Function with 6 arguments:
+Positions the character\
+Function with 3 arguments:
 - Player variable
-- X axis
-- Z axis
-- Y axis
-- Player direction in degrees
-- Memory
+- Pos array
+  - X axis
+  - Z axis
+  - Y axis
+  - Player direction in degrees
+- Motion (in hexadecimal)
 ```squirrel
 SetCharaPosAndMotName(Arion, [
 		-6.0,
