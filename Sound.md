@@ -76,3 +76,17 @@ while (CMND_SND_IS_LOADING(hEvSnd))
 - "M_92" -> A mysterious Boy
 - "M_93" -> The Ultimate Warriors
 - "M_94" -> Football Is Awesome
+- "J_02" -> Will of Fight
+- "J_03" -> Victory High Five!
+- "J_04" -> Colors of Sadness
+- "J_05" -> Goal!
+- "J_07" -> Achivment
+- "J_08" -> Achivment 2
+- "J_09" -> Taisen Road Complete
+- "J_10" -> Objective!
+- "J_11" -> Victory Cheer!
+- "J_12" -> Maybe Next Time
+- "J_13" -> What's the Score?
+- "J_15" -> Crushing Defat
+- "J_17" -> Crushing Defat
+- "J_18" -> Objective! (2)
