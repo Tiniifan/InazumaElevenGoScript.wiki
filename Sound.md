@@ -48,3 +48,31 @@ while (CMND_SND_IS_LOADING(hEvSnd))
 - "M_39" -> Attack Wave
 - "M_40" -> Fith Sector's Army
 - "M_41" -> A Devastating Attack
+- "M_42" -> Raimon Revival
+- "M_43" -> Clash!
+- "M_44" -> Spirit Samba Storm
+- "M_70" -> Raimon Junior High
+- "M_71" -> A Stroll Though Inazuma Town
+- "M_72" -> A Spot of Fun
+- "M_73" -> A Special Place
+- "M_74" -> Royal Academy - A New Challenge
+- "M_75" -> Prologue to Battle
+- "M_76" -> The Road to Roulette Park
+- "M_77" -> Zenith Stadium
+- "M_78" -> Battle
+- "M_79" -> The Heat of Battle
+- "M_80" -> All or Nothing
+- "M_81" -> Facing Mount Olympus
+- "M_82" -> Aim for the Top
+- "M_83" -> Sweat and Tears
+- "M_84" -> The Truth Revealed
+- "M_85" -> Spotter and Me
+- "M_86" -> Sanctum Island
+- "M_87" -> A Secred Training Ground
+- "M_88" -> Boundless Shining Rays
+- "M_89" -> Shadows of a Lost Age
+- "M_90" -> Surpassing the Ultimate
+- "M_91" -> Ultimate Power
+- "M_92" -> A mysterious Boy
+- "M_93" -> The Ultimate Warriors
+- "M_94" -> Football Is Awesome
