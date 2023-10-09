@@ -6,6 +6,8 @@ while (CMND_SND_IS_LOADING(hEvSnd))
 {
 	suspend();
 }
+
+CMND_SND_PLAY(hEvSnd);
 ```
 
 ## Sound Resource
