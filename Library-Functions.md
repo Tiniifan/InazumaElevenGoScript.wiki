@@ -168,7 +168,7 @@ Functions with 2 arguments:
 - Player variable
 - Icon name (you can use hex like: "\x0083r\x0083b\x0083N\x0083\x008a01" or the decoded string "ビックリ01")
   - ビックリ01 -> Exclamation mark
-  -ハッとする01 -> Cheer
+  - ハッとする01 -> Cheer
 ```squirrel
 CMND_SET_ICON_TO_CHARA(Arion, "\x0083r\x0083b\x0083N\x0083\x008a01");
 CMND_SET_ICON_TO_CHARA(Arion, "ビックリ01");
@@ -219,8 +219,8 @@ You can use the other functions in the library, but some library functions don't
 Adds a temporary player to a team\
 Function with 4 arguments:
 - Team
- - 0: Your team
- - 1: Opposing team
+  - 0: Your team
+  - 1: Opposing team
 - Player number
 - Level
 - Position
@@ -231,8 +231,8 @@ CMND_BTL_ADD_MEMBER(0, "para_cp0008", 99, 1);
 Changes the position of a player on a team\
 Function with 3 arguments:
 - Team
- - 0: Your team
- - 1: Opposing team
+  - 0: Your team
+  - 1: Opposing team
 - Player number
 - Position
 ```squirrel
@@ -242,8 +242,8 @@ CMND_BTL_CHANGR_MEMBER_POS(0, "para_cp0001", 1);
 Changes a team's boots and gloves\
 Function with 3 arguments:
 - Team
- - 0: Your team
- - 1: Opposing team
+  - 0: Your team
+  - 1: Opposing team
 - Shoes number
 - Gloves number
 ```squirrel
@@ -253,8 +253,8 @@ CMND_BTL_SET_SHOES_AND_GLOVE(0, "ssa0001", "sga0001");
 Changes team formation\
 Function with 2 arguments:
 - Team
- - 0: Your team
- - 1: Opposing team
+  - 0: Your team
+  - 1: Opposing team
 - Formation number
 ```squirrel
 CMND_BTL_SET_FORMATIONID(0, "ifb0301"); // Raimon mini battle formation
@@ -268,8 +268,8 @@ Function with 2 arguments:
 - Player number
 - Uniform number
 - Colours
- - 0 or false: home colours
- - 1 or true: away colours
+  - 0 or false: home colours
+  - 1 or true: away colours
 - Unknown
 - Unknown?
 ```squirrel
