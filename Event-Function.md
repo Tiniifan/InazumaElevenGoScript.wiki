@@ -185,14 +185,17 @@ local hCam = CMND_GET_ACT_CAMERA();
 CamCtrlInit(hCam);
 ```
 ## CamCtrlSetPosRef
-Set the camera position during an event
+Set the camera position during an event\
+Functon with 2 arguments :
+- Cam variable, usually `__hcam`
+- Positions `[x_pos, z_pos, y_pos, x_ref, z_ref, y_ref]`
 ```squirrel
 CamCtrlSetPosRef(hCam, [
-		x_pos,
-		z_pos,
-		y_pos,
-		x_ref,
-		z_ref,
-		y_ref
+		126.8,
+		93.699997,
+		-150.2,
+		115.9,
+		35.0,
+		-232.0
 	]);
 ```
