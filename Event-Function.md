@@ -187,7 +187,7 @@ CamCtrlInit(hCam);
 ## CamCtrlSetPosRef
 Set the camera position during an event\
 Functon with 2 arguments :
-- Cam variable, usually `__hcam`
+- Cam variable, usually `__hCam`
 - Positions `[x_pos, z_pos, y_pos, x_ref, z_ref, y_ref]`
 ```squirrel
 CamCtrlSetPosRef(hCam, [
