@@ -177,3 +177,22 @@ Function with 3 arguments:
 ```squirrel
 local Arion = CreateEvHiMdlForNumber("\x0082\x00c4\x0082\x00f1\x0082\x00dcH", 8, 1);
 ```
+# Camera
+## CamCtrlInit
+Creates the camera
+```squirrel
+local hCam = CMND_GET_ACT_CAMERA();
+CamCtrlInit(hCam);
+```
+## CamCtrlSetPosRef
+Set the camera position during an event
+```squirrel
+CamCtrlSetPosRef(hCam, [
+		x_pos,
+		z_pos,
+		y_pos,
+		x_ref,
+		z_ref,
+		y_ref
+	]);
+```
