@@ -148,7 +148,8 @@ Function with 6 arguments:
   - 61 -> Crossed arms
   - 71 -> Angry
   - 91 -> Hand in pocket
-- Expression (based on texture)
+- Expression (based on texture)  
+![expressionshow](https://github.com/user-attachments/assets/e53b53f7-bd2b-427e-a58e-9aca36a6cf36)
 - Unknown 
 - Player number
 ```squirrel
