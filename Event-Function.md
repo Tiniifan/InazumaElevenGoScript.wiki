@@ -141,16 +141,10 @@ Function with 6 arguments:
 - Position
   - EV_CHARA_POS_RIGHT -> Right
   - EV_CHARA_POS_LEFT -> Left
-- Pose
-  - 11 -> Normal
-  - 41 -> Hand on side
-  - 52 -> Hand on side with arm up movement
-  - 61 -> Crossed arms
-  - 71 -> Angry
-  - 91 -> Hand in pocket
-- Expression (based on texture)  
-![expressionshow](https://github.com/user-attachments/assets/e53b53f7-bd2b-427e-a58e-9aca36a6cf36)
-- Unknown 
+- Pose (Check [All Stand Animation](https://github.com/Tiniifan/InazumaElevenGoScript/wiki/Character-Pose))
+- Mouth (based on texture)
+- Eyes (based on texture)   
+![expressionshow](https://github.com/user-attachments/assets/e7e7dd24-99e0-446f-b689-7e1380b85cd2)
 - Player number
 ```squirrel
 SetHiMdlPosAndMotID(Arion, EV_CHARA_POS_RIGHT, [
