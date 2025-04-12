@@ -144,7 +144,7 @@ Function with 6 arguments:
 - Pose (Check [All Stand Animation](https://github.com/Tiniifan/InazumaElevenGoScript/wiki/Character-Pose))
 - Mouth (based on texture)
 - Eyes (based on texture)   
-![expressionshow](https://github.com/user-attachments/assets/e7e7dd24-99e0-446f-b689-7e1380b85cd2)
+![expressionshow](https://github.com/user-attachments/assets/ce410c28-70fc-45d2-8bb4-f9aa4d4d6c9b)
 - Player number
 ```squirrel
 SetHiMdlPosAndMotID(Arion, EV_CHARA_POS_RIGHT, [
